@@ -1,9 +1,9 @@
 Welcome to the website wiki!
 
-## index.html
+### index.html
 Home Page presenting example of "privacy by design" computer configuration
 
-## story.html
+### story.html
 Background and motivation
 
 ## alert.html
